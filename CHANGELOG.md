@@ -2,6 +2,18 @@
 
 Changes are described from the user's perspective, without implementation details.
 
+## 0.2.1
+
+### Security
+
+- Updated the server's HTTP libraries (Hono 4.13.23 and Hono Node.js adapter 2.1.11) to include upstream security fixes.
+
+### Maintenance
+
+- Updated React and React DOM to 19.3.1 and the image processing library Sharp to 0.35.6.
+- Updated the build, type-checking, formatting, and browser test tools, including Vite 8.4.6, TypeScript 7.1.2, Prettier 3.10.3, and Playwright 1.66.1.
+- Updated the GitHub Actions used to set up Node.js and sign in to the container registry during releases.
+
 ## 0.2.0
 
 ### Security
